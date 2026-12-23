@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the working paper."
+title: "Citadel Forge research: code and reproduction material"
+type: software
+authors:
+  - family-names: sledgeghost
+    orcid: "https://orcid.org/0009-0007-2648-7151"
+  - family-names: cipherthorn
+    orcid: "https://orcid.org/0009-0004-8096-3620"
+license: MIT
+repository-code: "https://github.com/CitadelForge-io/research"
+url: "https://citadelforge.io/publications"
+preferred-citation:
+  type: report
+  title: "Procedural Justice in Bug Bounty Review: What Can Be Verified Without Disclosing Another Researcher's Report"
+  authors:
+    - family-names: sledgeghost
+      orcid: "https://orcid.org/0009-0007-2648-7151"
+    - family-names: cipherthorn
+      orcid: "https://orcid.org/0009-0004-8096-3620"
+  doi: 10.5281/zenodo.25537948
+  year: 2026
+  institution:
+    name: Citadel Forge
